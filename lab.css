@@ -1,0 +1,54 @@
+.container {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 10px;
+}
+
+
+input, select, textarea {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+}
+
+input:focus, textarea:focus {
+  border-color: #0066cc;
+  outline: none;
+}
+input:invalid, select:invalid, textarea:invalid {
+  border-color: red;
+}
+
+
+input:valid, select:valid, textarea:valid {
+  border-color: green;
+}
+
+
+button:hover {
+  background-color: #0066cc;
+  color: #fff;
+}
+
+
+.radio-group input[type="radio"]:checked {
+  border: 2px solid #0066cc;
+  background-color: #e0f7ff;
+  box-shadow: 0 0 5px #0066cc;
+}
+
+
+.radio-group input[type="radio"]:checked + label {
+  color: #0066cc;
+  font-weight: bold;
+}
+
+
+input:first-of-type {
+  border-radius: 20px;
+}
